@@ -12,8 +12,7 @@ get on `/api/generatekey?unique_number={your_mobile_number}` will give you the a
 **NOTE: API_KEY needs to pass for all the images routes, starting with `/api/images/`. Can be passed in the headers for or in the url as token as the key and API_KEY as the value.**
 ***
 
-
-![postman4](https://user-images.githubusercontent.com/9073610/29366543-ea35a4a4-82b7-11e7-92c3-9b7944f52767.PNG)
+![postman6](https://user-images.githubusercontent.com/9073610/29429558-bad7a8ae-83ae-11e7-95c1-6b18ae195205.PNG)
 
 ### Upload Image
 post on `/api/images/?token={{API_KEY}}` in postman will give something like-
