@@ -3,7 +3,7 @@ Welcome to the upload-image-apis wiki!
 ## API specs
 ### Generating API_KEY API's-
 you can get your api_key with this route.
-- **GET** `http://localhost:3000/api/generatekey/` will give you your _API_KEY_ . Response will be-
+- **GET** `http://localhost:3000/api/generatekey/?unique_number={your_mobile_number}` will give you your _API_KEY_ . Response will be-
 ```
 {
     "API_KEY": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjoxLCJpYXQiOjE1MDI4ODc0OTEsImV4cCI6MTUwMj...",
