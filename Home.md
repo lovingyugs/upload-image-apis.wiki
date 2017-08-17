@@ -1,6 +1,8 @@
 Welcome to the upload-image-apis wiki!
 
 ## API specs
+
+For postman embedded link see here: https://github.com/lovingyugs/upload-image-apis/wiki/postman
 ### Generating API_KEY API's-
 You can get your api_key with this route. You have to give your mobile number(10 digits valid mobile number) to get access to the API_KEY.
 - **GET** `http://localhost:3000/api/generatekey/?unique_number={your_mobile_number}` will give you your _API_KEY_ . Response will be-
