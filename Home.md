@@ -11,7 +11,7 @@ You can get your api_key with this route. You have to give your mobile number(10
 }
 ```
 ### Image API's-
-All the requests need to pass **_API_KEY_  **as token either in the URL or in the headers or in the body. Example-
+All the requests need to pass **_API_KEY_  ** as token either in the URL or in the headers or in the body. Example-
 ```
 http://localhost:3000/api/images/?token=API_KEY
 or
