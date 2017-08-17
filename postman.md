@@ -7,7 +7,7 @@ Just click on the above link to get all the API's request calls in your local po
 ![Postman upload api folder](https://user-images.githubusercontent.com/9073610/29364896-a5874402-82b2-11e7-92cd-a44449db3c74.PNG)
 
 ### Getting API_KEY
-get on `/api/generatekey` will give you the api_key.
+get on `/api/generatekey?unique_number={your_mobile_number}` will give you the api_key.
 
 **NOTE: API_KEY needs to pass for all the images routes, starting with `/api/images/`. Can be passed in the headers for or in the url as token as the key and API_KEY as the value.**
 ***
