@@ -20,7 +20,7 @@ and pass the API_KEY in the headers with the key as x-access-token and value as 
 ```
 
  - **GET**  `/api/images` will get all the images linked to the provided access key. Pass the token in the headers or in url.
- - **GET**  `/api/images/'image_name.ext' (name with extension without quotes)`: one image.
+ - **GET**  `/api/images/'image_name.ext' (name with extension without quotes)` will get single image with the given name.
  - **POST** `/api/images` Uploads a new Image. Pass the image in the form-data. 
  - **PATCH** `/api/images` Updates the image . Pass the image in the form-data.
  - **DELETE** `/api/images/'image_name.ext' (name with extension without quotes)` delete one image.
